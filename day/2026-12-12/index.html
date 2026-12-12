@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уязвимости и новости ИБ за 12 декабря 2026 — @vuln_news_ru</title>
+<meta name="description" content="Сводки и срочные посты канала @vuln_news_ru за 12 декабря 2026. CVE-2026-102338, CVE-2026-136494, CVE-2026-140097">
+<link rel="canonical" href="https://liquid377.github.io/vuln-news-archive/day/2026-12-12/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Уязвимости и новости ИБ за 12 декабря 2026 — @vuln_news_ru">
+<meta property="og:description" content="Сводки и срочные посты канала @vuln_news_ru за 12 декабря 2026. CVE-2026-102338, CVE-2026-136494, CVE-2026-140097">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a></p><h1>Уязвимости и новости ИБ за 12 декабря 2026</h1><section><h2>Материалы дня</h2><h3>Уязвимости</h3><ul class="list"><li><a href="../../cve/CVE-2026-102338/"><b>CVE-2026-102338</b> Отказ в обслуживании (DoS) в OpenWrt</a><small>CVSS 7.5 · NVD ещё не подтвердил · без учётной записи</small></li><li><a href="../../cve/CVE-2026-136494/"><b>CVE-2026-136494</b> PostgreSQL Anonymizer: исправлено 2 уязвимости</a><small>CVSS 9.9 · NVD ещё не подтвердил</small></li><li><a href="../../cve/CVE-2026-140097/"><b>CVE-2026-140097</b> Удалённое выполнение кода в Vite</a><small>эксплуатируется</small></li><li><a href="https://github.com/advisories/GHSA-xgmw-vgg5-rr4v">Удалённое выполнение произвольного кода в Microsoft</a><small>CVSS 9.8 · NVD ещё не подтвердил · без учётной записи</small></li></ul><h3>Исследования</h3><ul class="list"><li><a href="https://habr.com/ru/articles/1118698/">GitLab 19.2+ вставляет на страницы задач скрытый блок с инструкциями для ИИ-агентов</a><small>Проверьте в исходном коде страницы задачи наличие блока с атрибутом data-testid=ai-context и классом gl-hidden.</small></li></ul><h3>Утечки</h3><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/">Ryanair: утекли данные около 500 тыс. пассажиров через платёжного провайдера APEXX</a></li></ul><h3>Крипта</h3><ul class="list"><li><a href="https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit">Hylo: эксплойт пула Earn Pool, злоумышленник получил $5.19 million, проект предлагает 10% баунти</a><small>$5,19 млн</small></li></ul></section><section><h2>Посты канала</h2><article class="post" id="m367"><div class="when">08:00 МСК · <a href="https://t.me/vuln_news_ru/367">открыть в Telegram</a></div><div class="tg"><b>Утренняя сводка · 12 декабря, суббота</b>
+<i>6 материалов · 1 уязвимость уже эксплуатируется</i>
+
+<b>🛡 Уязвимости</b>
+
+<b>Удалённое выполнение кода в Vite</b>
+Неаутентифицированный атакующий может выполнить произвольный код на сервере разработки Vite. Уязвимость касается только приложений, чей dev-сервер открыт в сеть.
+<b>Эксплуатируется</b> · <code><a href="../../cve/CVE-2026-140097/">CVE-2026-140097</a></code> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097" rel="nofollow noopener" target="_blank">CISA KEV ↗</a> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140097" rel="nofollow noopener" target="_blank">NVD ↗</a>
+
+<b>PostgreSQL Anonymizer: исправлено 2 уязвимости</b>
+Выпуск закрывает две ошибки в функциях, которые выполняются с правами владельца и доступны всем ролям.
+<i>CVSS 9.9 · NVD ещё не подтвердил · исправлено в</i> <code>3.4.0</code><i>, уязвимы с</i> <code>0.10.0</code> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-136494" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+<code><a href="../../cve/CVE-2026-136494/">CVE-2026-136494</a></code> 9.9 · <code>CVE-2026-136498</code> 9.9
+
+<b>Удалённое выполнение произвольного кода в Microsoft</b>
+Атакующий без учётной записи по сети может выполнить произвольный код в QUIC-компоненте .NET на Windows из-за использования памяти после освобождения.
+<i>CVSS 9.8 · NVD ещё не подтвердил · без учётной записи</i> · <a href="https://github.com/advisories/GHSA-xgmw-vgg5-rr4v" rel="nofollow noopener" target="_blank">github.com ↗</a>
+
+<b>Отказ в обслуживании (DoS) в OpenWrt</b>
+Неаутентифицированный атакующий из сети может вывести из строя веб-интерфейс роутера OpenWrt, открывая много параллельных HTTP-соединений с незавершёнными заголовками.
+<code><a href="../../cve/CVE-2026-102338/">CVE-2026-102338</a></code> · <i>CVSS 7.5 · NVD ещё не подтвердил · без учётной записи</i> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-102338" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+<b>🔬 Исследования</b>
+
+<b>GitLab 19.2+ вставляет на страницы задач скрытый блок с инструкциями для ИИ-агентов</b>
+Автор проверил страницы задач GitLab 19.2 и новее: в каждую вставлен скрытый блок с инструкциями для ИИ-агентов, и отключить его администраторы не могут.
+<i>Проверьте в исходном коде страницы задачи наличие блока с атрибутом data-testid=ai-context и классом gl-hidden.</i> · <a href="https://habr.com/ru/articles/1118698/" rel="nofollow noopener" target="_blank">Хабр ↗</a>
+
+<b>💧 Утечки</b>
+
+<b>Ryanair: утекли данные около 500 тыс. пассажиров через платёжного провайдера APEXX</b>
+Ryanair сообщила, что через базу данных её платёжного провайдера APEXX неизвестная третья сторона получила несанкционированный доступ примерно 3 декабря 2026 года. <a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/" rel="nofollow noopener" target="_blank">BleepingComputer ↗</a>
+
+#сводка · @vuln_news_ru</div></article><article class="post" id="m368"><div class="when">14:00 МСК · <a href="https://t.me/vuln_news_ru/368">открыть в Telegram</a></div><div class="tg"><b>Дневная сводка · 12 декабря, суббота</b>
+
+<b>🪙 Крипта</b>
+
+<b>Hylo: эксплойт пула Earn Pool, злоумышленник получил $5.19 million, проект предлагает 10% баунти</b>
+По данным The Defiant, Solana-протокол сообщил, что его Earn Pool потерял 9.86 million hyUSD, а злоумышленник, по оценке издания, получил $5.19 million; проект предлагает 10% баунти за возврат средств.
+<i>$5,19 млн</i> · <a href="https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit" rel="nofollow noopener" target="_blank">The Defiant ↗</a>
+
+#сводка · @vuln_news_ru</div></article></section><nav class="pager"><a href="../../day/2026-12-11/">← 11 декабря 2026</a></nav><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уязвимости и новости ИБ за 11 декабря 2026 — @vuln_news_ru</title>
+<meta name="description" content="Сводки и срочные посты канала @vuln_news_ru за 11 декабря 2026. CVE-2026-115945, CVE-2026-131837, CVE-2026-131921, CVE-2026-139933, CVE-2026-149921, CVE-2026-128304">
+<link rel="canonical" href="https://liquid377.github.io/vuln-news-archive/day/2026-12-11/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Уязвимости и новости ИБ за 11 декабря 2026 — @vuln_news_ru">
+<meta property="og:description" content="Сводки и срочные посты канала @vuln_news_ru за 11 декабря 2026. CVE-2026-115945, CVE-2026-131837, CVE-2026-131921, CVE-2026-139933, CVE-2026-149921, CVE-2026-128304">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a></p><h1>Уязвимости и новости ИБ за 11 декабря 2026</h1><section><h2>Материалы дня</h2><h3>Уязвимости</h3><ul class="list"><li><a href="../../cve/CVE-2026-115945/"><b>CVE-2026-115945</b> Внедрение команд в TP-Link Archer AX73</a><small>CVSS 8.5 · NVD ещё не подтвердил · нужны права администратора</small></li><li><a href="../../cve/CVE-2026-131837/"><b>CVE-2026-131837</b> Использование памяти после освобождения в llama.cpp</a><small>CVSS 8.1 · NVD ещё не подтвердил · без учётной записи</small></li><li><a href="../../cve/CVE-2026-131921/"><b>CVE-2026-131921</b> OpenStack 9.0.1: исправлено 2 уязвимости</a><small>CVSS 8.3 · NVD ещё не подтвердил</small></li><li><a href="../../cve/CVE-2026-139933/"><b>CVE-2026-139933</b> Ошибка проверки криптографической подписи в Microsoft Teams SDK</a><small>CVSS 9.1 · NVD ещё не подтвердил · без учётной записи</small></li><li><a href="../../cve/CVE-2026-149921/"><b>CVE-2026-149921</b> Недостаточная проверка входных данных в MongoDB Python Driver</a><small>CVSS 9.1 · NVD ещё не подтвердил · без учётной записи</small></li><li><a href="../../cve/CVE-2026-128304/"><b>CVE-2026-128304</b> Переполнение кучи в Microsoft Windows</a><small>CVSS 8.1 · без учётной записи</small></li></ul><h3>Кибератаки в России и СНГ</h3><ul class="list"><li><a href="https://www.securitylab.ru/news/585436.php">Обновление: Microsoft выпустила внеплановый патч для IIS: уязвимость CVE-2026-105519 уже используют в атаках</a></li></ul><h3>Утечки</h3><ul class="list"><li><a href="https://habr.com/ru/articles/1118614/">Японская WHI Holdings: утекли данные сотрудников 10 клиентов, IPO отложено</a></li><li><a href="https://www.cnews.ru/news/top/2026-12-11_iz_it-sistem_fbr_ukradeny">ФБР: из ИТ-систем украдены данные не менее 100 тыс. человек</a></li></ul><h3>Крипта</h3><ul class="list"><li><a href="https://thedefiant.io/news/security/primal-patches-web-exploit-that-exposed-nostr-keys">Primal устранил веб-эксплойт, раскрывавший ключи Nostr</a></li></ul><h3>Право и ФСТЭК</h3><ul class="list"><li><a href="https://fstec.ru/dokumenty/vse-dokumenty/informatsionnye-i-analiticheskie-materialy/informatsionnoe-soobshchenie">ФСТЭК России: Информационное сообщение от 11 декабря 2026 г.</a></li><li><a href="https://reestr.fstec.ru/reg3">Реестр ФСТЭК: 1 новый сертификат</a><small>новых: 1, изменено: 8</small></li><li><a href="https://fstec.ru/territorialnye-organy/dalnevostochnyj-federalnyj-okrug/deyatelnost-dfo/ofitsialnye-meropriyatiya-dfo/metodicheskij-sbor-2-dekabrya-2026-g-g-khabarovsk">ФСТЭК России: Методический сбор 2 декабря 2026 г., г. Хабаровск</a></li><li><a href="https://www.consultant.ru/law/review/209906593.html">Обновлен классификатор программ для ЭВМ и баз данных: часть классов исключена, добавлены новые</a></li></ul></section><section><h2>Посты канала</h2><article class="post" id="m364"><div class="when">08:00 МСК · <a href="https://t.me/vuln_news_ru/364">открыть в Telegram</a></div><div class="tg"><b>Утренняя сводка · 11 декабря, пятница</b>
+<i>6 материалов</i>
+
+<b>🛡 Уязвимости</b>
+
+<b>Использование памяти после освобождения в <code>llama.cpp</code></b>
+Удалённый атакующий без учётной записи может выполнить произвольный код на сервере <code>llama.cpp</code>. Под угрозой серверы, доступные из сети: код выполняется от имени сервисной учётной записи.
+<code><a href="../../cve/CVE-2026-131837/">CVE-2026-131837</a></code> · <i>CVSS 8.1 · NVD ещё не подтвердил · без учётной записи</i> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-131837" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+<b>OpenStack 9.0.1: исправлено 2 уязвимости</b>
+Выпуск закрывает ошибки разделения контекста авторизации: в Mistral клиент может подменить заголовки и задать чужой проект.
+<i>CVSS 8.3 · NVD ещё не подтвердил · исправлено в</i> <code>7.0.1</code><i>,</i> <code>8.0.1</code><i>,</i> <code>9.0.1</code> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-131921" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+<code>CVE-2026-144709</code> 8.6 · <code><a href="../../cve/CVE-2026-131921/">CVE-2026-131921</a></code> 8.3
+
+<b>Ошибка проверки криптографической подписи в Microsoft Teams SDK</b>
+Неавторизованный атакующий по сети может выдать себя за другую сторону в приложениях на базе Microsoft Teams SDK из-за неверной проверки криптографической подписи.
+<code><a href="../../cve/CVE-2026-139933/">CVE-2026-139933</a></code> · <i>CVSS 9.1 · NVD ещё не подтвердил · без учётной записи · исправлено в</i> <code>2.2.2</code><i>, уязвимы с</i> <code>1.0.0</code> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-139933" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+<b>Недостаточная проверка входных данных в MongoDB Python Driver</b>
+Атакующий, чьё значение имени файла приложение передаёт в GridFS, может удалить или переименовать чужие файлы, подменив имя условием выборки в MongoDB Python Driver.
+<code><a href="../../cve/CVE-2026-149921/">CVE-2026-149921</a></code> · <i>CVSS 9.1 · NVD ещё не подтвердил · без учётной записи · уязвимы до</i> <code>4.20.2</code> <i>включительно</i> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-149921" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+<b>Внедрение команд в TP-Link Archer AX73</b>
+Атакующий из той же сети с учётной записью может выполнить произвольные команды в роутере Archer AX73 и получить полный контроль над устройством.
+<code><a href="../../cve/CVE-2026-115945/">CVE-2026-115945</a></code> · <i>CVSS 8.5 · NVD ещё не подтвердил · нужны права администратора</i> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-115945" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+<b>💧 Утечки</b>
+
+<b>Японская WHI Holdings: утекли данные сотрудников 10 клиентов, IPO отложено</b>
+Злоумышленники получили доступ к аккаунту облачного хранилища дочерней компании CYDAS, которое применялось при внедрении системы COMPANY Talent Management 2.0, и скачали 2222 файла. <a href="https://habr.com/ru/articles/1118614/" rel="nofollow noopener" target="_blank">Хабр ↗</a>
+
+#сводка · @vuln_news_ru</div></article><article class="post" id="m365"><div class="when">14:01 МСК · <a href="https://t.me/vuln_news_ru/365">открыть в Telegram</a></div><div class="tg"><b>Дневная сводка · 11 декабря, пятница</b>
+<i>3 материала</i>
+
+<b>🪙 Крипта</b>
+
+<b>Primal устранил веб-эксплойт, раскрывавший ключи Nostr</b>
+Социальное приложение Primal устранило веб-эксплойт, который раскрывал ключи Nostr. Пользователям рекомендовано отозвать подключения bitcoin-кошельков и проверить платежи, которые они не авторизовали. <a href="https://thedefiant.io/news/security/primal-patches-web-exploit-that-exposed-nostr-keys" rel="nofollow noopener" target="_blank">The Defiant ↗</a>
+
+<b>⚖️ Право и ФСТЭК</b>
+
+<b>ФСТЭК России: Информационное сообщение от 11 декабря 2026 г.</b>
+Об обновлении документов ФСТЭК России по сертификации средств защиты информации и аттестации объектов информатизации. <a href="https://fstec.ru/dokumenty/vse-dokumenty/informatsionnye-i-analiticheskie-materialy/informatsionnoe-soobshchenie" rel="nofollow noopener" target="_blank">ФСТЭК ↗</a>
+
+<b>Реестр ФСТЭК: 1 новый сертификат</b>
+Новый сертификат № 5138: Облачная платформа «SpaceVM» — ООО «ДАКОМ М». <a href="https://reestr.fstec.ru/reg3" rel="nofollow noopener" target="_blank">реестр ФСТЭК ↗</a>
+
+#сводка · @vuln_news_ru</div></article><article class="post" id="m366"><div class="when">19:00 МСК · <a href="https://t.me/vuln_news_ru/366">открыть в Telegram</a></div><div class="tg"><b>Вечерняя сводка · 11 декабря, пятница</b>
+<i>5 материалов</i>
+
+<b>🛡 Уязвимости</b>
+
+<b>Переполнение кучи в Microsoft Windows</b>
+Неаутентифицированный удалённый атакующий может выполнить произвольный код в Windows через службу факсов и сканирования. Уязвимость затрагивает несколько версий Windows 10 и 11.
+<code><a href="../../cve/CVE-2026-128304/">CVE-2026-128304</a></code> · <i>CVSS 8.1 · без учётной записи · исправлено в</i> <code>10.0.14393.9782</code> <i>и др.</i> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128304" rel="nofollow noopener" target="_blank">NVD ↗</a>
+
+<b>🚨 Кибератаки в России и СНГ</b>
+
+<b>Обновление: Microsoft выпустила внеплановый патч для IIS: уязвимость <a href="../../cve/CVE-2026-105519/">CVE-2026-105519</a> уже используют в атаках</b>
+Microsoft 10 декабря выпустила внеплановый патч для веб-сервера IIS, закрывающий уязвимость <a href="../../cve/CVE-2026-105519/">CVE-2026-105519</a> с оценкой 8,1 по CVSS, которую подтверждённо эксплуатируют. <a href="https://www.securitylab.ru/news/585436.php" rel="nofollow noopener" target="_blank">SecurityLab ↗</a>
+
+<b>💧 Утечки</b>
+
+<b>ФБР: из ИТ-систем украдены данные не менее 100 тыс. человек</b>
+Конгрессмен Джейми Раскин заявил, что в результате взлома ИТ-систем ФБР утекли личные данные не менее 100 тыс. человек, включая сведения о допуске к секретной информации сотрудников Белого дома, судей, Конгресса и агентов ФБР. <a href="https://www.cnews.ru/news/top/2026-12-11_iz_it-sistem_fbr_ukradeny" rel="nofollow noopener" target="_blank">CNews ↗</a>
+
+<b>⚖️ Право и ФСТЭК</b>
+
+<b>ФСТЭК России: Методический сбор 2 декабря 2026 г., г. Хабаровск</b>
+С представителями организаций-лицензиатов ФСТЭК России и органов по аттестации. <a href="https://fstec.ru/territorialnye-organy/dalnevostochnyj-federalnyj-okrug/deyatelnost-dfo/ofitsialnye-meropriyatiya-dfo/metodicheskij-sbor-2-dekabrya-2026-g-g-khabarovsk" rel="nofollow noopener" target="_blank">ФСТЭК ↗</a>
+
+<b>Обновлен классификатор программ для ЭВМ и баз данных: часть классов исключена, добавлены новые</b>
+Приказом Минцифры в классификатор программ для электронных вычислительных машин и баз данных внесены изменения: описания ряда классов изложены в новой редакции, некоторые классы признаны утратившими силу. <a href="https://www.consultant.ru/law/review/209906593.html" rel="nofollow noopener" target="_blank">КонсультантПлюс ↗</a>
+
+#сводка · @vuln_news_ru</div></article></section><nav class="pager"><a href="../../day/2026-12-10/">← 10 декабря 2026</a><a href="../../day/2026-12-12/">12 декабря 2026 →</a></nav><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>

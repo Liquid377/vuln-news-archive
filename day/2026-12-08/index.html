@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уязвимости и новости ИБ за 8 декабря 2026 — @vuln_news_ru</title>
+<meta name="description" content="Сводки и срочные посты канала @vuln_news_ru за 8 декабря 2026. CVE-2026-120665, CVE-2026-136756, CVE-2026-138296, CVE-2026-143532, CVE-2026-58922, CVE-2026-84991, CVE-2026-143147">
+<link rel="canonical" href="https://liquid377.github.io/vuln-news-archive/day/2026-12-08/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Уязвимости и новости ИБ за 8 декабря 2026 — @vuln_news_ru">
+<meta property="og:description" content="Сводки и срочные посты канала @vuln_news_ru за 8 декабря 2026. CVE-2026-120665, CVE-2026-136756, CVE-2026-138296, CVE-2026-143532, CVE-2026-58922, CVE-2026-84991, CVE-2026-143147">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a></p><h1>Уязвимости и новости ИБ за 8 декабря 2026</h1><section><h2>Материалы дня</h2><h3>Уязвимости</h3><ul class="list"><li><a href="../../cve/CVE-2026-120665/"><b>CVE-2026-120665</b> Ошибка проверки сертификата в OpenSSL</a><small>CVSS 9.8 · без учётной записи</small></li><li><a href="../../cve/CVE-2026-136756/"><b>CVE-2026-136756</b> Переполнение кучи в Text-Minify-XS</a><small>CVSS 9.1 · без учётной записи</small></li><li><a href="../../cve/CVE-2026-138296/"><b>CVE-2026-138296</b> 7-Zip 21.02: исправлено 3 уязвимости</a><small>CVSS 8.5 · NVD ещё не подтвердил</small></li><li><a href="../../cve/CVE-2026-143532/"><b>CVE-2026-143532</b> Обход ограничений безопасности в ядре Linux</a><small>CVSS 7.8 · нужен локальный доступ</small></li><li><a href="../../cve/CVE-2026-58922/"><b>CVE-2026-58922</b> Обход аутентификации в Android</a><small>CVSS 9.8 · без учётной записи</small></li><li><a href="../../cve/CVE-2026-84991/"><b>CVE-2026-84991</b> Отказ в обслуживании (DoS) в whatsapp-api-js</a><small>CVSS 7.5 · NVD ещё не подтвердил · без учётной записи</small></li><li><a href="../../cve/CVE-2026-143147/"><b>CVE-2026-143147</b> Запись за пределами буфера в Linux kernel</a><small>CVSS 7.8 · PoC · нужен локальный доступ</small></li></ul><h3>Исследования</h3><ul class="list"><li><a href="https://habr.com/ru/companies/F6/articles/1117060/">F6 выявила фишинговую кампанию против финорганизаций России с февраля по октябрь 2026 года</a><small>Проверьте почтовые вложения и файлы на рабочих станциях на наличие .scr-файлов с подстрокой DCIM_000 в имени, особенно в защищённых паролем архивах.</small></li></ul><h3>Утечки</h3><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/">HashiCorp: хакеры похитили ключи подписи и токены через взлом GitHub-ботов</a></li><li><a href="https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/">Australia Post: утекли данные 5 млн клиентов и 335 тыс. сотрудников</a></li><li><a href="https://www.cnews.ru/news/top/2026-12-08_krivye_drajvery_nvidia_priveli">NHN Cloud признала утечку данных после взлома южнокорейского суверенного ЦОДа</a></li></ul><h3>Крипта</h3><ul class="list"><li><a href="https://ru.beincrypto.com/zvonok-iz-konsulstva-indii-kak-moshenniki/">Мошенники по телефону под видом консульства Индии собрали около 510 BTC</a></li><li><a href="https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks">ApeChain готовится к перезапуску после эксплойта на $9,9 млн</a><small>$9,9 млн</small></li><li><a href="https://protos.com/latitude-server-outage-hits-solana-validators-users-report-stolen-funds/">Хостинг Latitude отключил API после сообщений о взломе серверов валидаторов Solana</a></li></ul></section><section><h2>Посты канала</h2><article class="post" id="m346"><div class="when">08:00 МСК · <a href="https://t.me/vuln_news_ru/346">открыть в Telegram</a></div><div class="tg"><b>Утренняя сводка · 8 декабря, вторник</b>
+<i>7 материалов</i>
+
+<b>Главное</b>
+
+<b>Ошибка проверки сертификата в OpenSSL</b>
+Атакующий, который может подделывать DNS-ответы клиента, способен выдать себя за любой сервер, к которому клиент OpenSSL подключается с шифрованием ClientHello (ECH).
+<code><a href="../../cve/CVE-2026-120665/">CVE-2026-120665</a></code> · <i>CVSS 9.8 · без учётной записи · исправлено в</i> <code>4.0.4</code><i>,</i> <code>4.1.1</code> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120665" rel="nofollow noopener" target="_blank">NVD ↗</a>
+<b>Проверить:</b> использует ли ваше ПО клиент OpenSSL с ECH и получает ли ECH-конфигурации из DNS без DNSSEC.
+
+<b>Обход аутентификации в Android</b>
+Удалённый атакующий может обойти проверку mTLS-аутентификации из-за расхождения в разборе данных и получить повышенные привилегии.
+<code><a href="../../cve/CVE-2026-58922/">CVE-2026-58922</a></code> · <i>CVSS 9.8 · без учётной записи · уязвимы 17</i> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58922" rel="nofollow noopener" target="_blank">NVD ↗</a>
+
+<b>Переполнение кучи в Text-Minify-XS</b>
+Атакующий, которому приложение на Perl передаёт недоверенный текст для минификации, может вызвать переполнение кучи в Text-Minify-XS.
+<code><a href="../../cve/CVE-2026-136756/">CVE-2026-136756</a></code> · <i>CVSS 9.1 · без учётной записи · исправлено в</i> <code>0.7.10</code><i>, уязвимы с</i> <code>0.3.0</code> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136756" rel="nofollow noopener" target="_blank">NVD ↗</a>
+<b>Проверить:</b> передаёт ли ваше приложение во внешний текст в Text::Minify::XS и не отключены ли предупреждения utf8 в нужной области кода (no warnings).
+
+<b>🛡 Уязвимости</b> · 3
+<blockquote><b>Отказ в обслуживании (DoS) в whatsapp-api-js</b>
+Удалённый атакующий может отправить на вебхук сервера огромное тело POST-запроса, и сервер исчерпает память и станет недоступен.
+<code><a href="../../cve/CVE-2026-84991/">CVE-2026-84991</a></code> · <i>CVSS 7.5 · NVD ещё не подтвердил · без учётной записи · исправлено в</i> <code>6.2.2</code> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-84991" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+<b>7-Zip 21.02: исправлено 3 уязвимости</b>
+В выпуске исправлены ошибки работы с памятью в обработчиках форматов архивов и образов. Чаще всего встречаются переполнение кучи и чтение за пределами буфера при разборе повреждённых файлов.
+<i>CVSS 8.5 · NVD ещё не подтвердил</i> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-138296" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+<code><a href="../../cve/CVE-2026-138296/">CVE-2026-138296</a></code> 8.5 · <code>CVE-2026-139947</code> 8.5 · <code>CVE-2026-139951</code> 4.8
+
+<b>Обход ограничений безопасности в ядре Linux</b>
+Непривилегированный локальный пользователь может занять TCP-порт, который уже слушает другой пользователь, и начать слушать его сам. Это нарушает изоляцию сервисов на системе, где работают несколько пользователей.
+<code><a href="../../cve/CVE-2026-143532/">CVE-2026-143532</a></code> · <i>CVSS 7.8 · нужен локальный доступ</i> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143532" rel="nofollow noopener" target="_blank">NVD ↗</a></blockquote>
+
+<b>💧 Утечки</b> · 1
+<blockquote><b>HashiCorp: хакеры похитили ключи подписи и токены через взлом GitHub-ботов</b>
+По данным Aikido, 5 декабря злоумышленники через два бот-аккаунта HashiCorp на GitHub запустили вредоносные workflow в 12 репозиториях, включая Vault и Terraform-провайдеры. <a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/" rel="nofollow noopener" target="_blank">BleepingComputer ↗</a></blockquote>
+
+#сводка · @vuln_news_ru</div></article><article class="post" id="m347"><div class="when">14:00 МСК · <a href="https://t.me/vuln_news_ru/347">открыть в Telegram</a></div><div class="tg"><b>Дневная сводка · 8 декабря, вторник</b>
+<i>3 материала</i>
+
+<b>🛡 Уязвимости</b>
+
+<b>Запись за пределами буфера в Linux kernel</b>
+Ошибка в учёте длины при формировании IPv4-пакетов с XFRM-заголовками (IPsec) в ядре Linux приводит к записи за пределами буфера и порче служебных данных skb. Последствия для системы в описании не уточнены.
+<code><a href="../../cve/CVE-2026-143147/">CVE-2026-143147</a></code> · <i>CVSS 7.8 · нужен локальный доступ</i> · <a href="https://github.com/ZakhiyahSatou/CVE-2026-143147-PoC" rel="nofollow noopener" target="_blank">PoC ↗</a> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143147" rel="nofollow noopener" target="_blank">NVD ↗</a>
+
+<b>🔬 Исследования</b>
+
+<b>F6 выявила фишинговую кампанию против финорганизаций России с февраля по октябрь 2026 года</b>
+F6 проанализировала вредоносную кампанию против финансовых организаций России: фишинговые письма с защищённым архивом, внутри которого три .scr-файла с общей подстрокой DCIM_000.
+<i>Проверьте почтовые вложения и файлы на рабочих станциях на наличие .scr-файлов с подстрокой DCIM_000 в имени, особенно в защищённых паролем архивах.</i> · <a href="https://habr.com/ru/companies/F6/articles/1117060/" rel="nofollow noopener" target="_blank">Хабр ↗</a>
+
+<b>💧 Утечки</b>
+
+<b>Australia Post: утекли данные 5 млн клиентов и 335 тыс. сотрудников</b>
+Australia Post сообщила, что злоумышленники похитили персональные данные около 5 млн клиентов и 335 тыс. нынешних и бывших сотрудников. По словам компании, банковские данные, сканы документов и операции не затронуты. <a href="https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/" rel="nofollow noopener" target="_blank">BleepingComputer ↗</a>
+
+#сводка · @vuln_news_ru</div></article><article class="post" id="m348"><div class="when">19:01 МСК · <a href="https://t.me/vuln_news_ru/348">открыть в Telegram</a></div><div class="tg"><b>Вечерняя сводка · 8 декабря, вторник</b>
+<i>4 материала</i>
+
+<b>💧 Утечки</b>
+
+<b>NHN Cloud признала утечку данных после взлома южнокорейского суверенного ЦОДа</b>
+Хакеры скомпрометировали гипервизор в ЦОДе NHN Cloud в Кванджу, после чего виртуальные машины клиентов начали отправлять трафик в открытый интернет. <a href="https://www.cnews.ru/news/top/2026-12-08_krivye_drajvery_nvidia_priveli" rel="nofollow noopener" target="_blank">CNews ↗</a>
+
+<b>🪙 Крипта</b>
+
+<b>ApeChain готовится к перезапуску после эксплойта на $9,9 млн</b>
+Запуск ApeChain запланирован на вторник, через неделю после эксплойта, из-за которого выпуск ApeCoin в обращении вырос. <a href="https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks" rel="nofollow noopener" target="_blank">Cointelegraph ↗</a>
+
+<b>Хостинг Latitude отключил API после сообщений о взломе серверов валидаторов Solana</b>
+Хостинг-провайдер Latitude отключил API и доступ к виртуальным машинам в понедельник, после того как клиенты сообщили о посторонних входах на свои серверы и предполагаемой краже средств. <a href="https://protos.com/latitude-server-outage-hits-solana-validators-users-report-stolen-funds/" rel="nofollow noopener" target="_blank">protos.com ↗</a>
+
+<b>Мошенники по телефону под видом консульства Индии собрали около 510 BTC</b>
+8 декабря компания AML Crypto опубликовала расследование схемы, в которой мошенники звонили жертвам под видом сотрудников консульства Индии и заставляли их оформлять на себя аккаунты и переводить деньги на покупку биткоинов. <a href="https://ru.beincrypto.com/zvonok-iz-konsulstva-indii-kak-moshenniki/" rel="nofollow noopener" target="_blank">ru.beincrypto.com ↗</a>
+
+#сводка · @vuln_news_ru</div></article></section><nav class="pager"><a href="../../day/2026-12-07/">← 7 декабря 2026</a><a href="../../day/2026-12-09/">9 декабря 2026 →</a></nav><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>
