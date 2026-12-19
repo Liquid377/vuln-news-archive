@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDU:2025-03185: Есть эксплойт: обход ограничений безопасности в Next.js — описание на русском</title>
+<meta name="description" content="BDU:2025-03185: Есть эксплойт: обход ограничений безопасности в Next.js">
+<link rel="canonical" href="https://liquid377.github.io/vuln-news-archive/bdu/2025-03185/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BDU:2025-03185: Есть эксплойт: обход ограничений безопасности в Next.js — описание на русском">
+<meta property="og:description" content="BDU:2025-03185: Есть эксплойт: обход ограничений безопасности в Next.js">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a> › <a href="../../day/2026-12-16/">16 декабря 2026</a></p><h1><span class="id">BDU:2025-03185</span> Есть эксплойт: обход ограничений безопасности в Next.js</h1><dl class="facts"><dt>Источник</dt><dd><a href="https://bdu.fstec.ru/vul/2025-03185" rel="nofollow noopener">https://bdu.fstec.ru/vul/2025-03185</a></dd></dl><section><h2>В канале</h2><article class="post"><div class="when">16 декабря 2026 · пост · <a href="https://t.me/vuln_news_ru/412">открыть в Telegram</a> · <a href="../../day/2026-12-16/">все материалы дня</a></div><div class="tg"><b>Есть эксплойт: обход ограничений безопасности в Next.js</b>
+Атакующий может обойти проверку авторизации в приложении на <code>Next.js</code>, если она выполняется в middleware, и получить доступ к закрытым страницам. Под угрозой приложения, которые полагаются на middleware для проверки прав.
+
+<b>Обновить в первую очередь</b>: удалённо по сети, без авторизации, без участия пользователя
+CVE опубликована 21 марта 2025
+Эксплойт: 1 PoC на GitHub: <a href="https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927" rel="nofollow noopener" target="_blank">Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927</a>; <a href="https://t.me/hacking_Attack/203944" rel="nofollow noopener" target="_blank">PoC в Telegram</a>. Не проверялся, бывают фейки с малварью
+Исправлено в 12.3.5, 13.5.9, 14.2.25, 15.2.3
+Проверить: Проверьте, выполняются ли проверки доступа в middleware вашего приложения.
+Если обновиться нельзя: Установка обновлений из доверенных источников. В связи со сложившейся обстановкой и введенными санкциями против Российской Федерации рекомендуется устанавливать обновления программного обеспечения только после оценки всех сопутствующих рисков. Компенсирующие меры: - ограничение возможности обработки уязвимым программным обеспечением запросов, содержащих заголовки x-middleware-subrequest - использование средств межсетевого экранирования уровня… (по данным БДУ)
+
+<code><a href="../../cve/CVE-2025-29927/">CVE-2025-29927</a></code> · CVSS 9.1 · <code><a href="../../bdu/2025-03185/">BDU:2025-03185</a></code>
+Источники: <a href="https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw" rel="nofollow noopener" target="_blank">github.com</a> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927" rel="nofollow noopener" target="_blank">NVD</a>
+
+<b>Upd:</b> <a href="https://t.me/vuln_news_ru/423" rel="nofollow noopener" target="_blank">Уже атакуют: обход ограничений безопасности в Next.js</a></div></article></section><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>

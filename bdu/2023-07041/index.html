@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDU:2023-07041: Уже атакуют: недостаточная проверка входных данных в Apache Tomcat — описание на русском</title>
+<meta name="description" content="BDU:2023-07041: Уже атакуют: недостаточная проверка входных данных в Apache Tomcat">
+<link rel="canonical" href="https://liquid377.github.io/vuln-news-archive/bdu/2023-07041/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BDU:2023-07041: Уже атакуют: недостаточная проверка входных данных в Apache Tomcat — описание на русском">
+<meta property="og:description" content="BDU:2023-07041: Уже атакуют: недостаточная проверка входных данных в Apache Tomcat">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a> › <a href="../../day/2026-12-17/">17 декабря 2026</a></p><h1><span class="id">BDU:2023-07041</span> Уже атакуют: недостаточная проверка входных данных в Apache Tomcat</h1><dl class="facts"><dt>Источник</dt><dd><a href="https://bdu.fstec.ru/vul/2023-07041" rel="nofollow noopener">https://bdu.fstec.ru/vul/2023-07041</a></dd></dl><section><h2>В канале</h2><article class="post"><div class="when">17 декабря 2026 · пост · <a href="https://t.me/vuln_news_ru/432">открыть в Telegram</a> · <a href="../../day/2026-12-17/">все материалы дня</a></div><div class="tg"><b>Уже атакуют: недостаточная проверка входных данных в Apache Tomcat</b>
+Неаутентифицированный удалённый атакующий может отправить специально подготовленный запрос с некорректным HTTP-заголовком, и Tomcat воспримет один запрос как несколько. Это открывает возможность HTTP request smuggling, если Tomcat стоит за обратным прокси.
+
+<b>Обновить сегодня</b>
+Уязвимость 2023 года, но CISA внесла её в каталог эксплуатируемых (KEV) только 16 декабря 2026
+Проверить: Проверьте, стоит ли Tomcat за обратным прокси или балансировщиком: без такой схемы атака на smuggling неактуальна.
+
+<code><a href="../../cve/CVE-2023-45648/">CVE-2023-45648</a></code> · <code><a href="../../bdu/2023-07041/">BDU:2023-07041</a></code>
+Источники: <a href="https://tomcat.apache.org/security-9" rel="nofollow noopener" target="_blank">tomcat.apache.org</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-45648" rel="nofollow noopener" target="_blank">CISA KEV</a></div></article></section><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>
