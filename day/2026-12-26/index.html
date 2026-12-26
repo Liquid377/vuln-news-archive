@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уязвимости и новости ИБ за 26 декабря 2026 — @vuln_news_ru</title>
+<meta name="description" content="Сводки и срочные посты канала @vuln_news_ru за 26 декабря 2026. CVE-2026-132450, CVE-2026-99491, CVE-2026-118028, CVE-2026-146294">
+<link rel="canonical" href="https://archive.schwartzioz.fyi/day/2026-12-26/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Уязвимости и новости ИБ за 26 декабря 2026 — @vuln_news_ru">
+<meta property="og:description" content="Сводки и срочные посты канала @vuln_news_ru за 26 декабря 2026. CVE-2026-132450, CVE-2026-99491, CVE-2026-118028, CVE-2026-146294">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a></p><h1>Уязвимости и новости ИБ за 26 декабря 2026</h1><section><h2>Материалы дня</h2><h3>Уязвимости</h3><ul class="list"><li><a href="../../cve/CVE-2026-132450/"><b>CVE-2026-132450</b> Обход ограничений безопасности в iOS</a><small>CVSS 7.5 · PoC · без учётной записи</small></li><li><a href="../../cve/CVE-2026-99491/"><b>CVE-2026-99491</b> Использование памяти после освобождения в Linux kernel</a><small>PoC</small></li><li><a href="../../cve/CVE-2026-118028/"><b>CVE-2026-118028</b> Продолжение выполнения после перенаправления в Apache Tomcat</a></li><li><a href="../../cve/CVE-2026-146294/"><b>CVE-2026-146294</b> Linux: уязвимость</a></li></ul><h3>Утечки</h3><ul class="list"><li><a href="https://habr.com/ru/articles/1125360/">SpaceWeb (Рунити): хакеры получили хеши паролей пользователей почтового хостинга</a></li></ul></section><section><h2>Посты канала</h2><article class="post" id="m536"><div class="when">08:01 МСК · <a href="https://t.me/vuln_news_ru/536">открыть в Telegram</a></div><div class="tg"><b>Утренняя сводка · 26 декабря, суббота</b>
+<i>3 материала</i>
+
+<b>Уязвимости</b>
+
+— <b>Использование памяти после освобождения в Linux kernel</b>
+Ошибка в драйвере планшетов Wacom в ядре Linux приводит к обращению к уже освобождённой памяти при отключении парного сенсорного устройства. Описание не уточняет, как её можно использовать на практике.
+<code><a href="../../cve/CVE-2026-99491/">CVE-2026-99491</a></code> · <i>исправлено в 3.14, уязвимы с</i> <code>3.13.8</code> · <a href="https://github.com/R0rt1z2/CVE-2026-99491" rel="nofollow noopener" target="_blank">PoC ↗</a> <i>(1 автор, не проверен)</i> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-99491" rel="nofollow noopener" target="_blank">NVD ↗</a>
+
+— <b>Обход ограничений безопасности в iOS</b>
+Шорткат в iOS может использовать чувствительные данные при определённых действиях, не запрашивая подтверждения у пользователя. Пользователь об этом не узнает, а личные данные становятся доступны шорткату без его решения.
+<code><a href="../../cve/CVE-2026-132450/">CVE-2026-132450</a></code> · <i>CVSS 7.5 · без учётной записи · уязвимы iOS and iPadOS до 27.3, macOS до 27.3, visionOS до 27.3, исправлено в 27.3</i> · <a href="https://github.com/OwenPawling/CVE-2026-132450" rel="nofollow noopener" target="_blank">PoC ↗</a> <i>(1 автор, не проверен)</i> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132450" rel="nofollow noopener" target="_blank">NVD ↗</a>
+
+<b>Утечки</b>
+
+— <b>SpaceWeb (Рунити): хакеры получили хеши паролей пользователей почтового хостинга</b>
+Компания SpaceWeb (ГК «Рунити») сообщила о попытке внешней атаки на почтовый хостинг, в ходе которой злоумышленники получили доступ к хешам паролей пользователей. <a href="https://habr.com/ru/articles/1125360/" rel="nofollow noopener" target="_blank">Хабр ↗</a></div></article><article class="post" id="m537"><div class="when">09:35 МСК · <a href="https://t.me/vuln_news_ru/537">открыть в Telegram</a></div><div class="tg"><b>Уже атакуют: geoserver, уязвимость по сети без учётной записи</b>
+Об атаках пишет VulnCheck KEV; в CISA KEV пока нет. Эксплойт: <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18586" rel="nofollow noopener" target="_blank">шаблон Nuclei</a>. Что делать — в исходном посте.
+
+<code><a href="../../cve/CVE-2026-120706/">CVE-2026-120706</a></code> · CVSS 8.2
+Источники: <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120706" rel="nofollow noopener" target="_blank">NVD</a> · <a href="https://api.vulncheck.com/v3/index/vulncheck-canaries?cve=CVE-2026-120706&amp;date=2026-12-23" rel="nofollow noopener" target="_blank">VulnCheck KEV</a></div></article><article class="post" id="m538"><div class="when">10:46 МСК · <a href="https://t.me/vuln_news_ru/538">открыть в Telegram</a></div><div class="tg"><b>Есть эксплойт: продолжение выполнения после перенаправления в Apache Tomcat</b>
+В Apache Tomcat сервер продолжает обрабатывать запрос уже после отправки ответа с перенаправлением, что нарушает ожидаемый порядок обработки. В описании не сказано, что именно может получить атакующий, но затронуты и давно не поддерживаемые ветки.
+
+<b>Обновить в первую очередь</b>
+<b>Условия атаки:</b> удалённо по сети, без авторизации, без участия пользователя
+CVE опубликована 19 ноября 2026
+<b>Эксплойт:</b> 1 PoC на GitHub: <a href="https://github.com/Dannners/CVE-2026-118028_POC" rel="nofollow noopener" target="_blank">Dannners/CVE-2026-118028_POC</a>. Не проверялся, бывают фейки с малварью
+<b>Уязвимые версии:</b> 8.5.100, до 9.0.123 включительно, до 10.1.61 включительно, до 11.0.27 включительно
+<b>Что сделать:</b> Обновиться до версии 11.0.29, 10.1.62 или 9.0.124. Версия 11.0.28 не выпускалась.
+
+<code><a href="../../cve/CVE-2026-118028/">CVE-2026-118028</a></code> · CVSS 9.1
+Источники: <a href="https://lists.apache.org/thread.html/jkny14sj62px2hswp7fjk1s5889m5d5r" rel="nofollow noopener" target="_blank">lists.apache.org</a> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118028" rel="nofollow noopener" target="_blank">NVD</a></div></article><article class="post" id="m539"><div class="when">14:00 МСК · <a href="https://t.me/vuln_news_ru/539">открыть в Telegram</a></div><div class="tg"><b>Дневная сводка · 26 декабря, суббота</b>
+
+<b>Уязвимости</b>
+
+— <b>Linux: уязвимость</b>
+<code><a href="../../cve/CVE-2026-146294/">CVE-2026-146294</a></code> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146294" rel="nofollow noopener" target="_blank">NVD ↗</a></div></article></section><nav class="pager"><a href="../../day/2026-12-25/">← 25 декабря 2026</a></nav><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDU:2024-06593: Уже атакуют: ошибка экранирования вывода в Apache HTTP Server — описание на русском</title>
+<meta name="description" content="BDU:2024-06593: Уже атакуют: ошибка экранирования вывода в Apache HTTP Server">
+<link rel="canonical" href="https://archive.schwartzioz.fyi/bdu/2024-06593/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BDU:2024-06593: Уже атакуют: ошибка экранирования вывода в Apache HTTP Server — описание на русском">
+<meta property="og:description" content="BDU:2024-06593: Уже атакуют: ошибка экранирования вывода в Apache HTTP Server">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a> › <a href="../../day/2026-12-17/">17 декабря 2026</a></p><h1><span class="id">BDU:2024-06593</span> Уже атакуют: ошибка экранирования вывода в Apache HTTP Server</h1><dl class="facts"><dt>Источник</dt><dd><a href="https://bdu.fstec.ru/vul/2024-06593" rel="nofollow noopener">https://bdu.fstec.ru/vul/2024-06593</a></dd></dl><section><h2>В канале</h2><article class="post"><div class="when">17 декабря 2026 · пост · <a href="https://t.me/vuln_news_ru/424">открыть в Telegram</a> · <a href="../../day/2026-12-17/">все материалы дня</a></div><div class="tg"><b>Уже атакуют: ошибка экранирования вывода в Apache HTTP Server</b>
+Атакующий может запускать скрипты в каталогах, которые разрешены конфигурацией, но не доступны напрямую по URL, либо увидеть исходный код CGI-скриптов. Под удар попадают серверы, где правила mod_rewrite и настройки позволяют такой доступ.
+
+<b>Обновить сегодня</b>
+Уязвимость 2024 года, но CISA внесла её в каталог эксплуатируемых (KEV) только 16 декабря 2026
+Эксплойт: 1 PoC на GitHub: <a href="https://github.com/d13-l1t3/cve-2024-38474" rel="nofollow noopener" target="_blank">d13-l1t3/cve-2024-38474</a>. Не проверялся, бывают фейки с малварью
+Проверить: Проверьте, используются ли в конфигурации правила перезаписи mod_rewrite и есть ли CGI-скрипты в каталогах, не доступных напрямую по URL.
+Если обновиться нельзя: Установка обновлений из доверенных источников. В связи со сложившейся обстановкой и введенными санкциями против Российской Федерации рекомендуется устанавливать обновления программного обеспечения только после оценки всех сопутствующих рисков. Компенсирующие меры: - использование средств межсетевого экранирования уровня веб-приложений для ограничения возможности удалённого доступа; - использование виртуальных частных сетей для организации… (по данным БДУ)
+
+<code><a href="../../cve/CVE-2024-38474/">CVE-2024-38474</a></code> · <code><a href="../../bdu/2024-06593/">BDU:2024-06593</a></code>
+Источники: <a href="https://httpd.apache.org/security/vulnerabilities_24.html" rel="nofollow noopener" target="_blank">httpd.apache.org</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-38474" rel="nofollow noopener" target="_blank">CISA KEV</a></div></article></section><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>
