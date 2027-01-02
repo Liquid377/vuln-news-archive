@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уязвимости и новости ИБ за 1 января 2027 — @vuln_news_ru</title>
+<meta name="description" content="Сводки и срочные посты канала @vuln_news_ru за 1 января 2027. CVE-2026-162952, CVE-2026-160777, CVE-2026-45185, CVE-2026-160808">
+<link rel="canonical" href="https://archive.schwartzioz.fyi/day/2027-01-01/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Уязвимости и новости ИБ за 1 января 2027 — @vuln_news_ru">
+<meta property="og:description" content="Сводки и срочные посты канала @vuln_news_ru за 1 января 2027. CVE-2026-162952, CVE-2026-160777, CVE-2026-45185, CVE-2026-160808">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a></p><h1>Уязвимости и новости ИБ за 1 января 2027</h1><section><h2>Материалы дня</h2><h3>Уязвимости</h3><ul class="list"><li><a href="../../cve/CVE-2026-162952/"><b>CVE-2026-162952</b> Внедрение команд ОС в D-Link DIR-868L</a><small>CVSS 9.4 · NVD ещё не подтвердил · PoC · нужны права администратора</small></li><li><a href="../../cve/CVE-2026-160777/"><b>CVE-2026-160777</b> Обход аутентификации в HaloPSA</a><small>CVSS 9.8 · эксплуатируется · PoC · без учётной записи</small></li><li><a href="../../cve/CVE-2026-45185/"><b>CVE-2026-45185</b> Использование памяти после освобождения в Exim</a></li><li><a href="../../cve/CVE-2026-160808/"><b>CVE-2026-160808</b> libnet: уязвимость</a></li></ul></section><section><h2>Посты канала</h2><article class="post" id="m589"><div class="when">06:07 МСК · <a href="https://t.me/vuln_news_ru/589">открыть в Telegram</a></div><div class="tg"><b>Есть эксплойт: расчёт свопов в TectonicPool по соотношению резервов, которое меняют депозит и вывод</b>
+В пуле TectonicPool в сети Ethereum 2026-12-31 цена свопа считается по соотношению покрытия каждого актива. Депозит и вывод в одной транзакции меняют масштаб этого соотношения, поэтому своп почти без проскальзывания приносит большую награду атакующему. По данным DeFiHackLabs, пул опустошили несколько отправителей за 41 минуту, общие потери ~49.6K USD.
+
+<b>Эксплойт:</b> <a href="https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/src/test/2026-12/TectonicPool_exp.sol" rel="nofollow noopener" target="_blank">TectonicPool_exp.sol</a>, воспроизводит атаку на копии сети
+<b>Актуальность:</b> код контракта после атаки не меняли; настройки и остаток средств не проверялись (на 1 января 2027)
+<b>Ущерб:</b> $50 тыс.
+<b>Сети:</b> Ethereum
+<b>Способ:</b> манипуляция соотношением резервов пула
+<b>Дата атаки:</b> 31 декабря 2026
+
+Источник: DeFiHackLabs</div></article><article class="post" id="m590"><div class="when">08:00 МСК · <a href="https://t.me/vuln_news_ru/590">открыть в Telegram</a></div><div class="tg"><b>Утренняя сводка · 1 января, пятница</b>
+
+<b>Уязвимости</b>
+
+— <b>Внедрение команд ОС в D-Link DIR-868L</b>
+Атакующий сможет выполнять команды операционной системы на роутере D-Link DIR-868L через настройки почтового сервера. Атака проводится удалённо, а итогом может стать полный контроль над устройством.
+<code><a href="../../cve/CVE-2026-162952/">CVE-2026-162952</a></code> · <i>CVSS 9.4 · NVD ещё не подтвердил · нужны права администратора · уязвимы 2.03b01, 2.05WWB02</i> · <a href="https://github.com/3028184062/dlink-dir868l-sendmail-cmdinj" rel="nofollow noopener" target="_blank">PoC ↗</a> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-162952" rel="nofollow noopener" target="_blank">cve.org ↗</a></div></article><article class="post" id="m591"><div class="when">10:02 МСК · <a href="https://t.me/vuln_news_ru/591">открыть в Telegram</a></div><div class="tg"><b>Brasil Bitcoin после взлома обещает клиентам отсутствие потерь</b>
+В обновлении от 31 декабря бразильская биржа Brasil Bitcoin сообщила, что ремонт систем начат и клиенты не понесут потерь, но срок возобновления их доступа не назван.
+
+Источник: <a href="https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach" rel="nofollow noopener" target="_blank">The Defiant</a></div></article><article class="post" id="m592"><div class="when">12:02 МСК · <a href="https://t.me/vuln_news_ru/592">открыть в Telegram</a></div><div class="tg"><b>Relay приостановил кроссчейн-сервис из-за предполагаемого эксплойта, около $10,9 млн</b>
+Relay приостановил кроссчейн-сервис на фоне предполагаемого эксплойта; по оценке ZachXBT, в инциденте задействовано около $10,9 млн, сроков восстановления работы компания не назвала.
+
+Источник: <a href="https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit" rel="nofollow noopener" target="_blank">The Defiant</a></div></article><article class="post" id="m593"><div class="when">14:00 МСК · <a href="https://t.me/vuln_news_ru/593">открыть в Telegram</a></div><div class="tg"><b>Дневная сводка · 1 января, пятница</b>
+<i>1 уязвимость уже эксплуатируется</i>
+
+<b>Уязвимости</b>
+
+— <b>Обход аутентификации в HaloPSA</b>
+Неаутентифицированный атакующий получает полный контроль над HaloPSA: создаёт администраторское API-приложение, сбрасывает пароли администраторов и удаляет заявки.
+<b>Эксплуатируется</b> · <code><a href="../../cve/CVE-2026-160777/">CVE-2026-160777</a></code> · <i>CVSS 9.8 · без учётной записи · исправлено в</i> <code>2.250.115</code><i>,</i> <code>2.264.9</code> · <a href="https://github.com/MSPNightmare/CVEs" rel="nofollow noopener" target="_blank">PoC ↗</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777" rel="nofollow noopener" target="_blank">CISA KEV ↗</a> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777" rel="nofollow noopener" target="_blank">NVD ↗</a></div></article><article class="post" id="m594"><div class="when">14:05 МСК · <a href="https://t.me/vuln_news_ru/594">открыть в Telegram</a></div><div class="tg"><b>Появился эксплойт: обход аутентификации в GeoServer</b>
+Эксплойт: <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18096" rel="nofollow noopener" target="_blank">шаблон Nuclei (на проверке)</a>. Что делать — в исходном посте.
+
+<code><a href="../../cve/CVE-2026-129245/">CVE-2026-129245</a></code> · CVSS 9.2
+Источники: <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129245" rel="nofollow noopener" target="_blank">NVD</a></div></article><article class="post" id="m595"><div class="when">14:11 МСК · <a href="https://t.me/vuln_news_ru/595">открыть в Telegram</a></div><div class="tg"><b>Есть эксплойт: использование памяти после освобождения в Exim</b>
+Удалённый атакующий без учётной записи может выполнить произвольный код на почтовом сервере Exim. Ошибка возникает при разборе тела письма во время передачи CHUNKING и приводит к повреждению кучи.
+
+<b>Обновить в первую очередь:</b> есть публичный эксплойт
+<b>Условия атаки:</b> удалённо по сети, без авторизации, без участия пользователя
+CVE опубликована 12 мая 2026
+<b>Эксплойт:</b> <a href="https://github.com/projectdiscovery/nuclei-templates/pull/16213" rel="nofollow noopener" target="_blank">шаблон Nuclei (на проверке)</a>
+<b>Исправлено в</b> 4.99.3 или новее
+<b>Если обновиться нельзя:</b> Использование рекомендаций производителя: https://exim.org/static/doc/security/EXIM-Security-2026-05-01.1/ https://www.exim.org/static/doc/security/EXIM-Security-2026-05-01.1/EXIM-Security-2026-05-01.1.txt Компенсирующие меры: - использование средств межсетевого экранирования для ограничения возможности удалённого доступа к почтовому серверу; - сегментирование сети с целью ограничения доступа к почтовому серверу из других подсетей; -… (по данным БДУ)
+
+<code><a href="../../cve/CVE-2026-45185/">CVE-2026-45185</a></code> · CVSS 9.8 · <code><a href="../../bdu/2026-06520/">BDU:2026-06520</a></code>
+Источники: <a href="https://exim.org" rel="nofollow noopener" target="_blank">exim.org</a> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-45185" rel="nofollow noopener" target="_blank">NVD</a></div></article><article class="post" id="m596"><div class="when">19:00 МСК · <a href="https://t.me/vuln_news_ru/596">открыть в Telegram</a></div><div class="tg"><b>Вечерняя сводка · 1 января, пятница</b>
+
+<b>Уязвимости</b>
+
+— <b>libnet: уязвимость</b>
+<code><a href="../../cve/CVE-2026-160808/">CVE-2026-160808</a></code> · <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160808" rel="nofollow noopener" target="_blank">NVD ↗</a></div></article></section><nav class="pager"><a href="../../day/2026-12-31/">← 31 декабря 2026</a><a href="../../day/2027-01-02/">2 января 2027 →</a></nav><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>

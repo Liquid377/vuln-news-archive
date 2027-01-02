@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уязвимости и новости ИБ за 27 декабря 2026 — @vuln_news_ru</title>
+<meta name="description" content="Сводки и срочные посты канала @vuln_news_ru за 27 декабря 2026. CVE-2025-54236, CVE-2025-24016, CVE-2026-160176, CVE-2026-160174, CVE-2026-160175">
+<link rel="canonical" href="https://archive.schwartzioz.fyi/day/2026-12-27/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Уязвимости и новости ИБ за 27 декабря 2026 — @vuln_news_ru">
+<meta property="og:description" content="Сводки и срочные посты канала @vuln_news_ru за 27 декабря 2026. CVE-2025-54236, CVE-2025-24016, CVE-2026-160176, CVE-2026-160174, CVE-2026-160175">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a></p><h1>Уязвимости и новости ИБ за 27 декабря 2026</h1><section><h2>Материалы дня</h2><h3>Уязвимости</h3><ul class="list"><li><a href="../../cve/CVE-2025-54236/"><b>CVE-2025-54236</b> Захват сессии из-за недостаточной проверки входных данных в Adobe Commerce</a></li><li><a href="../../cve/CVE-2025-24016/"><b>CVE-2025-24016</b> RCE через небезопасную десериализацию в Wazuh</a></li><li><a href="../../cve/CVE-2026-160176/"><b>CVE-2026-160176</b> Внедрение команд ОС в D-Link</a></li><li><a href="../../cve/CVE-2026-160174/"><b>CVE-2026-160174</b> Некорректная проверка сертификатов в D-Link</a><small>CVSS 6.3 · NVD ещё не подтвердил · PoC · без учётной записи</small></li><li><a href="../../cve/CVE-2026-160175/"><b>CVE-2026-160175</b> Обход аутентификации в D-Link DCS-6501LH</a><small>CVSS 6.9 · NVD ещё не подтвердил · PoC · без учётной записи</small></li></ul><h3>Исследования</h3><ul class="list"><li><a href="https://habr.com/ru/articles/1125504/">После установки приложений Яндекса на Android появляются три браузера и три определителя номера</a><small>Проверьте в настройках Android список браузеров по умолчанию и определителей номера, есть ли там приложения Яндекса.</small></li><li><a href="https://habr.com/ru/articles/1125534/">Около четверти крупных цифровых компаний РФ открыли публичный MCP-шлюз в продакшен</a><small>Проверьте, что анонимный вызов POST tools/call к вашему MCP-шлюзу отбивается кодом 401 или 403, а не доходит до роутера инструментов</small></li></ul><h3>Утечки</h3><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/">Rogers предупреждает об утечке данных клиентов интернета и ТВ в Канаде</a></li></ul><h3>Крипта</h3><ul class="list"><li><a href="https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856">Северокорейские хакеры взломали компьютеры двух руководителей Binance до кражи $6,3 млрд</a><small>$6,3 млрд</small></li><li><a href="https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852">Coinbase: хакеры вывели корпоративные средства через ошибку депозитов на Рождество, оценка $86 млн</a><small>$86 млн</small></li><li><a href="https://x.com/yfarmxtracer/status/2136602663064048080">Есть эксплойт: некорректная проверка владельца позиции в контракте DAGrow позволила забирать чужие награды</a><small>PoC</small></li><li><a href="https://thedefiant.io/news/hacks/antarctic-wallet-says-it-shut-down-servers-after-hack">Кошелёк Antarctic отключил серверы после взлома</a></li><li><a href="https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw">Paribu связывает кражу $13,6 млн с уязвимостью инструмента безопасности</a><small>$13,6 млн</small></li></ul></section><section><h2>Посты канала</h2><article class="post" id="m543"><div class="when">03:51 МСК · <a href="https://t.me/vuln_news_ru/543">открыть в Telegram</a></div><div class="tg"><b>Уже атакуют: захват сессии из-за недостаточной проверки входных данных в Adobe Commerce</b>
+Атакующий может перехватить чужую сессию в Adobe Commerce и действовать от имени пользователя. Под угрозой конфиденциальность и целостность данных магазина.
+
+<b>Обновить сегодня</b>
+<b>Условия атаки:</b> удалённо по сети, без авторизации, без участия пользователя
+В каталоге эксплуатируемых CISA KEV с 24 октября 2025
+Атаки подтверждает БДУ ФСТЭК
+<b>Эксплойт:</b> <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18770" rel="nofollow noopener" target="_blank">шаблон Nuclei (на проверке)</a>
+<b>Уязвимые версии:</b> до 2.4.4-p15 включительно
+<b>Если обновиться нельзя:</b> Установка обновлений из доверенных источников. В связи со сложившейся обстановкой и введенными санкциями против Российской Федерации рекомендуется устанавливать обновления программного обеспечения только после оценки всех сопутствующих рисков. Компенсирующие меры: - использование средств межсетевого экранирования уровня веб-приложений (WAF); - ограничение доступа из внешних сетей (Интернет); - сегментирование сети для ограничения доступа к… (по данным БДУ)
+
+<code><a href="../../cve/CVE-2025-54236/">CVE-2025-54236</a></code> · CVSS 9.1 · <code><a href="../../bdu/2025-10942/">BDU:2025-10942</a></code>
+Источники: <a href="https://helpx.adobe.com/security/products/magento/apsb25-88.html" rel="nofollow noopener" target="_blank">helpx.adobe.com</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-54236" rel="nofollow noopener" target="_blank">CISA KEV</a></div></article><article class="post" id="m544"><div class="when">04:50 МСК · <a href="https://t.me/vuln_news_ru/544">открыть в Telegram</a></div><div class="tg"><b>Появился эксплойт: запись за пределами буфера в Microsoft Windows Kerberos</b>
+Неавторизованный удалённый атакующий выполнит код на машине с Windows, отправив специально подготовленные данные по сети в службу Kerberos. Уязвимость затрагивает серверы и рабочие станции, где включён Kerberos. Эксплойт: 1 PoC на GitHub: <a href="https://github.com/Dannners/CVE-2026-132566_POC" rel="nofollow noopener" target="_blank">Dannners/CVE-2026-132566_POC</a>. Не проверялся, среди PoC бывают фейки с малварью. Обновите в первую очередь до Windows 10 Version 1607 10.0.14393.9782, Windows 10 Version 1809 10.0.17763.9623, Windows 10 Version 21H2 10.0.19044.7940, Windows 10 Version 22H2 10.0.19045.7940.
+
+<code><a href="../../cve/CVE-2026-132566/">CVE-2026-132566</a></code> · CVSS 9.8
+Источники: <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132566" rel="nofollow noopener" target="_blank">NVD</a></div></article><article class="post" id="m545"><div class="when">08:00 МСК · <a href="https://t.me/vuln_news_ru/545">открыть в Telegram</a></div><div class="tg"><b>Утренняя сводка · 27 декабря, воскресенье</b>
+<i>6 материалов</i>
+
+<b>Исследования</b>
+
+— <b>После установки приложений Яндекса на Android появляются три браузера и три определителя номера</b>
+Автор настроил телефон для мамы из приложений RuStore и проверил на эмуляторе Android 13, что три программы Яндекса претендуют на роль браузера.
+<i>Проверьте в настройках Android список браузеров по умолчанию и определителей номера, есть ли там приложения Яндекса.</i> · <a href="https://habr.com/ru/articles/1125504/" rel="nofollow noopener" target="_blank">Хабр ↗</a>
+
+— <b>Около четверти крупных цифровых компаний РФ открыли публичный MCP-шлюз в продакшен</b>
+Автор проверил 6 894 публичных MCP-эндпоинта в мире и 30 российских продакшен-шлюзов: 29 из них ответили по HTTPS. Проверка показала, что у части серверов защита периметра отличается от глобальной выборки.
+<i>Проверьте, что анонимный вызов POST tools/call к вашему MCP-шлюзу отбивается кодом 401 или 403, а не доходит до роутера инструментов</i> · <a href="https://habr.com/ru/articles/1125534/" rel="nofollow noopener" target="_blank">Хабр ↗</a>
+
+<b>Крипта</b>
+
+— <b>Coinbase: хакеры вывели корпоративные средства через ошибку депозитов на Рождество, оценка $86 млн</b>
+Главный по безопасности Coinbase Джефф Лунглхофер заявил, что на Рождество злоумышленники использовали ошибку в обработке депозитов и украли «небольшую сумму корпоративных средств», а клиентские средства не затронуты; по его словам, ошибка исправлена… <a href="https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852" rel="nofollow noopener" target="_blank">theblock.co ↗</a>
+
+— <b>Северокорейские хакеры взломали компьютеры двух руководителей Binance до кражи $6,3 млрд</b>
+По данным The Wall Street Journal, северокорейские хакеры взломали компьютеры как минимум пяти сотрудников Binance, включая двух руководителей, в серии ранее не раскрытых атак, начавшихся почти год назад. <a href="https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856" rel="nofollow noopener" target="_blank">theblock.co ↗</a>
+
+— <b>Есть эксплойт: некорректная проверка владельца позиции в контракте DAGrow позволила забирать чужие награды</b>
+По данным DeFiHackLabs, в проекте DAGrow в сети Ethereum ошибка контракта позволила злоумышленнику получить награды других пользователей пре-сейла.
+<a href="https://github.com/SunWeb3Sec/DeFiHackLabs/blob/main/src/test/2026-12/DAGrow_exp.sol" rel="nofollow noopener" target="_blank">PoC ↗</a> · <a href="https://x.com/yfarmxtracer/status/2136602663064048080" rel="nofollow noopener" target="_blank">x.com ↗</a>
+
+<a href="https://telegra.ph/Utrennyaya-svodka--27-dekabrya-voskresene-12-27" rel="nofollow noopener" target="_blank">Полная сводка без сокращений</a> <i>(ещё 1 материал)</i></div></article><article class="post" id="m546"><div class="when">09:06 МСК · <a href="https://t.me/vuln_news_ru/546">открыть в Telegram</a></div><div class="tg"><b>Уже атакуют: RCE через небезопасную десериализацию в Wazuh</b>
+Атакующий с доступом к API Wazuh, скомпрометированная панель или сервер кластера выполнит код на сервере Wazuh. В некоторых конфигурациях на это хватит и скомпрометированного агента.
+
+<b>Обновить сегодня</b>
+<b>Условия атаки:</b> удалённо по сети, нужна учётная запись, без участия пользователя
+В каталоге эксплуатируемых CISA KEV с 10 июня 2025
+Атаки подтверждает БДУ ФСТЭК
+<b>Эксплойт:</b> <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18825" rel="nofollow noopener" target="_blank">шаблон Nuclei (на проверке)</a>
+<b>Исправлено в</b> 4.9.1 или новее
+<b>Проверить:</b> кто имеет доступ к API Wazuh, и есть ли в кластере серверы или агенты, которым вы не полностью доверяете.
+<b>Если обновиться нельзя:</b> Установка обновлений из доверенных источников. В связи со сложившейся обстановкой и введенными санкциями против Российской Федерации рекомендуется устанавливать обновления программного обеспечения только после оценки всех сопутствующих рисков. Компенсирующие меры: - использование средств межсетевого экранирования для ограничения удаленного доступа к уязвимому программному обеспечению; - использование «белого» списка IP-адресов для ограничения… (по данным БДУ)
+
+<code><a href="../../cve/CVE-2025-24016/">CVE-2025-24016</a></code> · CVSS 9.9 · <code><a href="../../bdu/2025-01366/">BDU:2025-01366</a></code>
+Источники: <a href="https://github.com/wazuh/wazuh/security/advisories/GHSA-hcrc-79hj-m3qh" rel="nofollow noopener" target="_blank">github.com</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-24016" rel="nofollow noopener" target="_blank">CISA KEV</a></div></article><article class="post" id="m547"><div class="when">09:17 МСК · <a href="https://t.me/vuln_news_ru/547">открыть в Telegram</a></div><div class="tg"><b>Butter Network: ранние возвраты средств после эксплойта, TraceFast насчитал около $9,100</b>
+По данным The Defiant, TraceFast насчитал около $9,100 ранних возвратов средств после эксплойта Butter Network. Операторы бота готовы пересмотреть отклонённые заявки только по токенам, которые бот перевёл через роутер Butter, при своевременной подаче и действительной подписи от затронутого кошелька.
+
+<b>Что сделать:</b> Подать заявку вовремя и приложить действительную подпись от затронутого кошелька
+
+Источник: <a href="https://thedefiant.io/news/hacks/early-repayments-traced-after-butter-network-exploit" rel="nofollow noopener" target="_blank">The Defiant</a></div></article><article class="post" id="m548"><div class="when">14:00 МСК · <a href="https://t.me/vuln_news_ru/548">открыть в Telegram</a></div><div class="tg"><b>Дневная сводка · 27 декабря, воскресенье</b>
+
+<b>Крипта</b>
+
+— <b>Paribu связывает кражу $13,6 млн с уязвимостью инструмента безопасности</b>
+По данным The Defiant, Paribu связывает кражу $13,6 млн с уязвимостью инструмента безопасности. <a href="https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw" rel="nofollow noopener" target="_blank">The Defiant ↗</a>
+
+— <b>Кошелёк Antarctic отключил серверы после взлома</b>
+Оператор кошелька Antarctic отключил серверы после взлома и пообещал покрыть убытки из резервного счёта, но не назвал срок восстановления доступа. <a href="https://thedefiant.io/news/hacks/antarctic-wallet-says-it-shut-down-servers-after-hack" rel="nofollow noopener" target="_blank">The Defiant ↗</a></div></article><article class="post" id="m549"><div class="when">15:46 МСК · <a href="https://t.me/vuln_news_ru/549">открыть в Telegram</a></div><div class="tg"><b>Есть эксплойт: внедрение команд ОС в D-Link</b>
+Удалённый атакующий выполнит команды операционной системы на камере D-Link DCS-6501LH. Это даёт полный контроль над устройством и возможность использовать его во внутренней сети.
+
+<b>Обновить в первую очередь</b>
+<b>Условия атаки:</b> удалённо по сети, без авторизации, без участия пользователя
+<b>Эксплойт:</b> опубликован: <a href="https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F9" rel="nofollow noopener" target="_blank">github.com</a>. Не проверялся, бывают фейки с малварью
+<b>Уязвимые версии:</b> 3.03.02
+
+<code><a href="../../cve/CVE-2026-160176/">CVE-2026-160176</a></code> · CVSS 10
+Источники: <a href="https://vuldb.com/vuln/465490" rel="nofollow noopener" target="_blank">vuldb.com</a> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-160176" rel="nofollow noopener" target="_blank">CVE.org</a>
+
+<b>Upd:</b> подтверждено NVD</div></article><article class="post" id="m550"><div class="when">19:00 МСК · <a href="https://t.me/vuln_news_ru/550">открыть в Telegram</a></div><div class="tg"><b>Вечерняя сводка · 27 декабря, воскресенье</b>
+<i>3 материала</i>
+
+<b>Уязвимости</b>
+
+— <b>Некорректная проверка сертификатов в D-Link</b>
+Удалённый атакующий может обойти проверку сертификатов в облачном агенте mydlink на камерах D-Link DCS-1100 и DCS-1130L. В описании не уточняется, к чему это приводит на практике.
+<code><a href="../../cve/CVE-2026-160174/">CVE-2026-160174</a></code> · <i>CVSS 6.3 · NVD ещё не подтвердил · без учётной записи · уязвимы DCS-1100</i> <code>1.08.8707</code><i>, DCS-1130L</i> <code>1.08.8707</code> · <a href="https://github.com/dujiaode/D-Link/tree/main/dcs-1130l/v1.08.8707/DCS1130L-F4" rel="nofollow noopener" target="_blank">PoC ↗</a> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-160174" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+— <b>Обход аутентификации в D-Link DCS-6501LH</b>
+Удалённый атакующий без учётной записи может обратиться к локальному серверу mydlink на камере D-Link DCS-6501LH, минуя проверку доступа.
+<code><a href="../../cve/CVE-2026-160175/">CVE-2026-160175</a></code> · <i>CVSS 6.9 · NVD ещё не подтвердил · без учётной записи · уязвимы</i> <code>3.03.02</code> · <a href="https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F8" rel="nofollow noopener" target="_blank">PoC ↗</a> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-160175" rel="nofollow noopener" target="_blank">cve.org ↗</a>
+
+<b>Утечки</b>
+
+— <b>Rogers предупреждает об утечке данных клиентов интернета и ТВ в Канаде</b>
+Канадский оператор связи Rogers Communications уведомил клиентов о взломе: 20 декабря обнаружен несанкционированный доступ к внутренней системе, которую сотрудники используют для поддержки клиентов в Онтарио, Нью-Брансуике и Ньюфаундленде. <a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/" rel="nofollow noopener" target="_blank">BleepingComputer ↗</a></div></article></section><nav class="pager"><a href="../../day/2026-12-26/">← 26 декабря 2026</a><a href="../../day/2026-12-28/">28 декабря 2026 →</a></nav><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>

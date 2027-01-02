@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDU:2019-02070: Уже атакуют: обход ограничений безопасности в Jenkins — описание на русском</title>
+<meta name="description" content="BDU:2019-02070: Уже атакуют: обход ограничений безопасности в Jenkins">
+<link rel="canonical" href="https://archive.schwartzioz.fyi/bdu/2019-02070/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BDU:2019-02070: Уже атакуют: обход ограничений безопасности в Jenkins — описание на русском">
+<meta property="og:description" content="BDU:2019-02070: Уже атакуют: обход ограничений безопасности в Jenkins">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a> › <a href="../../day/2026-12-22/">22 декабря 2026</a></p><h1><span class="id">BDU:2019-02070</span> Уже атакуют: обход ограничений безопасности в Jenkins</h1><dl class="facts"><dt>Источник</dt><dd><a href="https://bdu.fstec.ru/vul/2019-02070" rel="nofollow noopener">https://bdu.fstec.ru/vul/2019-02070</a></dd></dl><section><h2>В канале</h2><article class="post"><div class="when">22 декабря 2026 · пост · <a href="https://t.me/vuln_news_ru/481">открыть в Telegram</a> · <a href="../../day/2026-12-22/">все материалы дня</a></div><div class="tg"><b>Уже атакуют: обход ограничений безопасности в Jenkins</b>
+Пользователь Jenkins с правом только на чтение выполнит произвольный код на главном узле сервера, обойдя песочницу плагина Script Security. Это даёт контроль над главным узлом Jenkins.
+
+<b>Обновить сегодня</b>
+<b>Условия атаки:</b> удалённо по сети, нужна учётная запись, без участия пользователя
+В каталоге эксплуатируемых CISA KEV с 25 апреля 2022
+Атаки подтверждает БДУ ФСТЭК
+<b>Эксплойт:</b> <a href="https://github.com/projectdiscovery/nuclei-templates/tree/main/http/cves/2019/CVE-2019-1003029.yaml" rel="nofollow noopener" target="_blank">шаблон Nuclei</a>
+<b>Уязвимые версии:</b> до 1.53 включительно
+<b>Проверить:</b> Проверьте, у каких пользователей есть право Overall/Read и установлен ли плагин Script Security.
+
+<code><a href="../../cve/CVE-2019-1003029/">CVE-2019-1003029</a></code> · CVSS 9.9 · <code><a href="../../bdu/2019-02070/">BDU:2019-02070</a></code>
+Источники: <a href="https://access.redhat.com/errata/RHSA-2019:0739" rel="nofollow noopener" target="_blank">access.redhat.com</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2019-1003029" rel="nofollow noopener" target="_blank">CISA KEV</a></div></article></section><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDU:2023-05199: Уже атакуют: повышение привилегий в MinIO — описание на русском</title>
+<meta name="description" content="BDU:2023-05199: Уже атакуют: повышение привилегий в MinIO">
+<link rel="canonical" href="https://archive.schwartzioz.fyi/bdu/2023-05199/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BDU:2023-05199: Уже атакуют: повышение привилегий в MinIO — описание на русском">
+<meta property="og:description" content="BDU:2023-05199: Уже атакуют: повышение привилегий в MinIO">
+<meta property="og:site_name" content="Архив @vuln_news_ru">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="../../">Архив @vuln_news_ru</a>
+<nav><a href="https://t.me/vuln_news_ru">Канал</a> <a href="https://t.me/vuln_news_ru_bot?start=archive">Бот уведомлений</a></nav></header>
+<main>
+<p class="crumbs"><a href="../../">Архив</a> › <a href="../../day/2026-12-13/">13 декабря 2026</a></p><h1><span class="id">BDU:2023-05199</span> Уже атакуют: повышение привилегий в MinIO</h1><dl class="facts"><dt>Источник</dt><dd><a href="https://bdu.fstec.ru/vul/2023-05199" rel="nofollow noopener">https://bdu.fstec.ru/vul/2023-05199</a></dd></dl><section><h2>В канале</h2><article class="post"><div class="when">13 декабря 2026 · пост · <a href="https://t.me/vuln_news_ru/377">открыть в Telegram</a> · <a href="../../day/2026-12-13/">все материалы дня</a></div><div class="tg"><b>Уже атакуют: повышение привилегий в MinIO</b>
+Атакующий с учётными данными S3 и включённым Console API может записать объект в любой бакет MinIO, в том числе служебный, и повысить привилегии. Причина в обходе ограничений на зарезервированные бакеты.
+
+<b>Обновить сегодня</b>: удалённо по сети, нужна учётная запись, без участия пользователя
+В каталоге эксплуатируемых CISA KEV с 19 сентября 2023
+Атаки подтверждает БДУ ФСТЭК
+Эксплойт: <a href="https://github.com/projectdiscovery/nuclei-templates/tree/main/http/cves/2023/CVE-2023-28434.yaml" rel="nofollow noopener" target="_blank">шаблон Nuclei</a>
+Что сделать: Обновитесь до версии RELEASE.2023-03-20T20-16-18Z или новее. Обходной вариант из описания: отключить браузерный доступ переменной MINIO_BROWSER=off.
+Проверить: Проверьте, включён ли браузерный доступ к консоли и выдавались ли ключи с широкими правами на все бакеты.
+Если обновиться нельзя: Установка обновлений из доверенных источников. В связи со сложившейся обстановкой и введенными санкциями против Российской Федерации рекомендуется устанавливать обновления программного обеспечения только после оценки всех сопутствующих рисков. Компенсирующие меры: - включение доступа к API-браузера и отключение уязвимого функционала путем установки значения «MINIO_BROWSER=off»; - использование средств межсетевого экранирования уровня… (по данным БДУ)
+
+<code><a href="../../cve/CVE-2023-28434/">CVE-2023-28434</a></code> · CVSS 8.8 · <code><a href="../../bdu/2023-05199/">BDU:2023-05199</a></code>
+Источники: <a href="https://github.com/minio/minio/security/advisories/GHSA-2pxw-r47w-4p8c" rel="nofollow noopener" target="_blank">github.com</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-28434" rel="nofollow noopener" target="_blank">CISA KEV</a></div></article></section><aside class="cta">Новые уязвимости — в канале <a href="https://t.me/vuln_news_ru">@vuln_news_ru</a> три раза в день. Уведомления только по вашему ПО — в боте <a href="https://t.me/vuln_news_ru_bot?start=archive">@vuln_news_ru_bot</a>.</aside>
+</main>
+<footer>Уязвимости и новости информационной безопасности на русском из Telegram-канала
+<a href="https://t.me/vuln_news_ru">@vuln_news_ru</a>. Тексты готовятся автоматически по открытым источникам
+(NVD, CISA KEV, БДУ ФСТЭК, СМИ) — сверяйтесь с бюллетенем производителя.</footer>
+</body>
+</html>
